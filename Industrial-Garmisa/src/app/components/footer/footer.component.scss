@@ -1,0 +1,92 @@
+.footer {
+  background-color: var(--gray-900);
+  color: white;
+  padding: 4rem 0 2rem;
+  
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+    
+    .footer-section {
+      .footer-title {
+        font-size: 1.3rem;
+        margin-bottom: 1.5rem;
+        color: white;
+        font-family: 'Montserrat', sans-serif;
+      }
+      
+      .footer-description {
+        color: var(--gray-400);
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+      }
+      
+      .social-links {
+        display: flex;
+        gap: 1rem;
+        
+        .social-link {
+          width: 40px;
+          height: 40px;
+          background-color: var(--gray-800);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          text-decoration: none;
+          transition: background-color 0.3s ease;
+          
+          &:hover {
+            background-color: var(--accent-color);
+          }
+        }
+      }
+      
+      .footer-links {
+        list-style: none;
+        
+        li {
+          margin-bottom: 0.75rem;
+          
+          a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            
+            &:hover {
+              color: var(--accent-color);
+            }
+          }
+        }
+      }
+      
+      .contact-info {
+        list-style: none;
+        
+        li {
+          display: flex;
+          align-items: flex-start;
+          gap: 0.75rem;
+          margin-bottom: 1rem;
+          color: var(--gray-400);
+          
+          i {
+            color: var(--accent-color);
+            margin-top: 0.25rem;
+          }
+        }
+      }
+    }
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid var(--gray-800);
+    padding-top: 2rem;
+    text-align: center;
+    color: var(--gray-500);
+    font-size: 0.9rem;
+  }
+}

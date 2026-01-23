@@ -1,0 +1,221 @@
+.hero-section {
+  background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.8)), 
+              url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 8rem 0;
+  text-align: center;
+  
+  .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    
+    .hero-title {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+      font-family: 'Montserrat', sans-serif;
+      
+      @media (max-width: 768px) {
+        font-size: 2.5rem;
+      }
+    }
+    
+    .hero-description {
+      font-size: 1.3rem;
+      margin-bottom: 2.5rem;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+    
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      
+      @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  }
+}
+
+.services-section {
+  padding: 6rem 0;
+  background-color: var(--gray-100);
+  
+  .section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    
+    .section-title {
+      font-size: 2.5rem;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .section-description {
+      font-size: 1.1rem;
+      color: var(--gray-600);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+    
+    .service-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      
+      &:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        
+        .service-icon {
+          background-color: var(--accent-color);
+          color: white;
+        }
+      }
+      
+      .service-icon {
+        width: 70px;
+        height: 70px;
+        background-color: var(--gray-100);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1.5rem;
+        font-size: 1.8rem;
+        color: var(--accent-color);
+        transition: all 0.3s ease;
+      }
+      
+      .service-title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        color: var(--primary-color);
+      }
+      
+      .service-description {
+        color: var(--gray-600);
+        line-height: 1.6;
+      }
+    }
+  }
+}
+
+.about-section {
+  padding: 6rem 0;
+  
+  .about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    
+    .about-text {
+      .section-title {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        margin-bottom: 1.5rem;
+        font-family: 'Montserrat', sans-serif;
+      }
+      
+      p {
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+        color: var(--gray-700);
+      }
+      
+      .about-list {
+        list-style: none;
+        margin-bottom: 2rem;
+        
+        li {
+          margin-bottom: 0.75rem;
+          display: flex;
+          align-items: center;
+          gap: 0.75rem;
+          
+          i {
+            color: var(--success-color);
+          }
+        }
+      }
+    }
+    
+    .about-image {
+      .image-placeholder {
+        background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+        height: 400px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        
+        i {
+          font-size: 6rem;
+          margin-bottom: 1rem;
+        }
+        
+        p {
+          font-size: 1.5rem;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+
+.cta-section {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+  
+  .cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+    
+    .cta-title {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .cta-description {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+    
+    .btn {
+      background-color: white;
+      color: var(--primary-color);
+      
+      &:hover {
+        background-color: var(--gray-200);
+      }
+    }
+  }
+}

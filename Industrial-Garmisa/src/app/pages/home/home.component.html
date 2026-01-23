@@ -1,0 +1,85 @@
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">Soluciones Industriales Innovadoras</h1>
+      <p class="hero-description">
+        Más de 30 años proporcionando soluciones de ingeniería industrial 
+        de alta calidad para empresas líderes en el sector.
+      </p>
+      <div class="hero-buttons">
+        <a routerLink="/servicios" class="btn btn-primary">Nuestros Servicios</a>
+        <a routerLink="/contacto" class="btn">Contactar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Preview -->
+<section class="services-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <p class="section-description">
+        Ofrecemos una amplia gama de servicios industriales para optimizar 
+        sus procesos productivos.
+      </p>
+    </div>
+    
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let service of services">
+        <div class="service-icon">
+          <i [class]="service.icon"></i>
+        </div>
+        <h3 class="service-title">{{ service.title }}</h3>
+        <p class="service-description">{{ service.description }}</p>
+      </div>
+    </div>
+    
+    <div class="text-center mt-4">
+      <a routerLink="/servicios" class="btn btn-primary">Ver Todos los Servicios</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Preview -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2 class="section-title">Industrial Garmisa</h2>
+        <p>
+          Fundada en 1990, Industrial Garmisa se ha consolidado como líder 
+          en el sector industrial, ofreciendo soluciones innovadoras y de 
+          calidad comprobada.
+        </p>
+        <ul class="about-list">
+          <li><i class="fas fa-check-circle"></i> Más de 30 años de experiencia</li>
+          <li><i class="fas fa-check-circle"></i> Equipo de ingenieros especializados</li>
+          <li><i class="fas fa-check-circle"></i> Tecnología de última generación</li>
+          <li><i class="fas fa-check-circle"></i> Servicio post-venta garantizado</li>
+        </ul>
+        <a routerLink="/nosotros" class="btn btn-primary mt-3">Conócenos Mejor</a>
+      </div>
+      <div class="about-image">
+        <div class="image-placeholder">
+          <i class="fas fa-industry"></i>
+          <p>Industrial Garmisa</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content">
+      <h2 class="cta-title">¿Necesita una solución industrial?</h2>
+      <p class="cta-description">
+        Contáctenos hoy mismo para una consulta gratuita.
+      </p>
+      <a routerLink="/contacto" class="btn btn-primary">Solicitar Presupuesto</a>
+    </div>
+  </div>
+</section>
