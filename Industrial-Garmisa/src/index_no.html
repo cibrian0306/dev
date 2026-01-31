@@ -1,0 +1,569 @@
+<!-- app.component.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Industrial Garmisa - Especialistas en perforación y equipamiento de pozos profundos en Ciudad Guzmán, Jalisco." />
+  <title>Industrial Garmisa | Perforación de Pozos Profundos en Jalisco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <a class="skipLink" href="#inicio">Saltar al contenido</a>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbarInner">
+        <div class="topbarItems">
+          <span class="pill"><span class="dot"></span> Presupuestos · Atención inmediata</span>
+          <span class="pill">📍 Zapotlán El Grande, Jalisco</span>
+        </div>
+        <div class="topbarItems">
+          <a class="pill" href="mailto:contacto@industrialgarmisa.com">✉️ contacto@industrialgarmisa.com</a>
+          <a class="pill" href="tel:+523414133073">📞 341-413-3073</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="nav" aria-label="Navegación principal">
+
+        <!-- FILA SUPERIOR: LOGO + NOMBRE -->
+        <div class="navTop">
+          <a class="brand" href="#inicio">
+            <span class="logoBadge" aria-hidden="true">
+              <img class="logoImg"
+                  src="assets/img/logo.png"
+                  alt="Industrial Garmisa"
+                  width="100"
+                  height="60"
+                  loading="eager" />
+            </span>
+
+            <div class="brandText">
+              <strong>Industrial Garmisa</strong>
+              <span>Perforación de pozos profundos</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- FILA INFERIOR: MENÚ + BOTONES -->
+        <div class="navBottom">
+          <div class="navLinks" id="navLinks">
+            <a class="navA" href="#quienes" data-section="quienes">Quiénes somos</a>
+            <a class="navA" href="#servicios" data-section="servicios">Servicios</a>
+            <a class="navA" href="#portafolio" data-section="portafolio">Portafolio</a>
+            <a class="navA" href="#contacto" data-section="contacto">Contacto</a>
+          </div>
+
+          <div class="navActions">
+            <a class="btn btnGhost" href="#servicios">Ver servicios</a>
+            <a class="btn btnPrimary" href="#contacto">Solicitar presupuesto</a>
+            <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" id="menuButton" aria-controls="mobilePanel">☰</button>
+          </div>
+        </div>
+
+      </nav>
+      <div class="menuBackdrop" id="menuBackdrop" hidden></div>
+
+
+      <div class="mobilePanel" id="mobilePanel" hidden>
+        <div class="container">
+          <div class="mobilePanelInner">
+            <a class="navA" href="#quienes" data-section="quienes">Quiénes somos</a>
+            <a class="navA" href="#servicios" data-section="servicios">Servicios</a>
+            <a class="navA" href="#portafolio" data-section="portafolio">Portafolio</a>
+            <a class="navA" href="#contacto" data-section="contacto">Contacto</a>
+            <a class="btn btnPrimary mobilePanelCta" href="#contacto">Solicitar presupuesto</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="inicio" class="hero">
+    <div class="container">
+      <div class="heroGrid">
+
+        <div class="heroLeft">
+          <div class="badge">💧 <strong>Perforación de Pozos Profundos</strong></div>
+
+          <h1 class="heroTitle">
+            Especialistas en <em>perforación de pozos profundos</em> en Ciudad Guzmán, Jalisco
+          </h1>
+
+          <p class="heroText">
+            A la vanguardia en el equipamiento y perforación de pozos profundos.
+            Solicita un presupuesto para proyectos de perforación, equipamiento o mantenimiento.
+          </p>
+
+          <div class="heroCtas">
+            <a class="btn btnPrimary" href="#contacto">Solicitar presupuesto</a>
+            <a class="btn" href="#quienes">Conócenos</a>
+          </div>
+
+          <div class="heroMini" aria-label="Resumen">
+            <div class="heroMiniItem"><span class="check">✓</span> Respuesta inmediata</div>
+            <div class="heroMiniItem"><span class="check">✓</span> Soluciones integrales</div>
+            <div class="heroMiniItem"><span class="check">✓</span> Calidad y seguridad</div>
+          </div>
+        </div>
+
+        <aside class="heroCard" aria-label="Resumen">
+          <div class="heroImage">
+  <img
+    src="assets/img/hero-pozo.jpg"
+    alt="Perforación y equipamiento de pozos profundos en Ciudad Guzmán"
+    class="heroImg"
+    loading="eager"
+  />
+
+  <div class="heroImageOverlay"></div>
+
+    <div class="heroImageContent">
+      <div class="heroImageHeader">
+        <span class="tag">Equipamiento · Perforación · Reparación</span>
+        <span class="tag">Zapotlán El Grande</span>
+      </div>
+
+      <div class="heroStats">
+        <div class="stat">
+          <strong>+25 años</strong>
+          <span>de experiencia en la región</span>
+        </div>
+        <div class="stat">
+          <strong>Atención</strong>
+          <span>rápida y personalizada</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+          <div class="card cardNoMargin">
+            <div class="icon">🧾</div>
+            <h3>Trámites CONAGUA</h3>
+            <p>Te apoyamos en trámites ante la Comisión Nacional del Agua.</p>
+          </div>
+
+          <div class="card cardNoMargin miniCtaCard">
+            <div class="icon" aria-hidden="true">🚨</div>
+            <h3>Atención a emergencias</h3>
+            <p>Si tu pozo se detuvo o hay una falla crítica, atendemos con prioridad.</p>
+            <div class="ctaRow ctaRowTight">
+              <a class="btn btnPrimary btnSm" href="#contacto">Reportar ahora</a>
+              <a class="btn btnGhost btnSm" href="https://wa.me/523414133073" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <hr class="divider" />
+
+    <!-- Quienes Somos -->
+  <section id="quienes" class="about">
+    <div class="container">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">Quiénes somos</h2>
+          <p class="sectionSub">
+            Con sede en Zapotlán El Grande, Jalisco, en Industrial Garmisa sumamos más de 25 años de experiencia brindando
+            servicios especializados para la perforación y equipamiento de pozos profundos en Ciudad Guzmán y la región.
+          </p>
+          <div class="badgeRow" aria-label="Datos clave">
+            <span class="badge">+25 años de experiencia</span>
+            <span class="badge">Cobertura regional</span>
+            <span class="badge">Respuesta rápida</span>
+          </div>
+        </div>
+        <div class="sectionRight">🏗️ Experiencia regional</div>
+      </div>
+
+      <div class="aboutGridTop">
+        <article class="aboutIntroCard">
+          <h3>Asesoría y gestión para tu proyecto</h3>
+          <p>
+            Podemos apoyarte con trámites ante la Comisión Nacional del Agua (CONAGUA) y con la planeación técnica del servicio.
+            Trabajamos con soluciones integrales de principio a fin.
+          </p>
+
+          <div class="ctaRow ctaRowTop">
+            <a class="btn btnPrimary" href="#contacto">Contáctanos</a>
+            <a class="btn" href="#servicios">Ver servicios</a>
+          </div>
+        </article>
+
+        <article class="aboutIntroCard aboutIntroAlt">
+          <h3>Equipos e insumos de calidad</h3>
+          <p>
+            Trabajamos con líneas confiables de equipos de bombeo e insumos para perforación, equipamiento y reparación de pozos profundos,
+            además de sistemas de riego, zanjado y construcción de líneas eléctricas.
+          </p>
+
+          <div class="ctaRow ctaRowTop">
+            <a class="btn" href="#portafolio">Ver portafolio</a>
+            <a class="btn btnPrimary" href="#contacto">Solicitar presupuesto</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="subHeader">
+        <div>
+          <h3>Nuestra misión y visión</h3>
+          <p class="sectionSub">La base de nuestro trabajo es operar con seguridad, calidad y comunicación clara en cada proyecto.</p>
+        </div>
+        <div class="sectionRight">✅ Confianza y seguimiento</div>
+      </div>
+
+      <div class="grid2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <h3>Misión</h3>
+          <p>Entregar servicios confiables de perforación, equipamiento y mantenimiento, cuidando los tiempos de respuesta y la operación segura en campo.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>Visión</h3>
+          <p>Ser un referente regional por la calidad técnica, la atención y el seguimiento a cada proyecto.</p>
+        </article>
+      </div>
+
+      <div class="grid3 valuesGrid">
+        <article class="card valueCard">
+          <div class="valueTop">
+            <span class="valueIcon" aria-hidden="true">🦺</span>
+            <h3>Seguridad</h3>
+          </div>
+          <p>Procedimientos claros y prevención de riesgos en sitio.</p>
+        </article>
+        <article class="card valueCard">
+          <div class="valueTop">
+            <span class="valueIcon" aria-hidden="true">✅</span>
+            <h3>Calidad</h3>
+          </div>
+          <p>Componentes y prácticas orientadas a durabilidad.</p>
+        </article>
+        <article class="card valueCard">
+          <div class="valueTop">
+            <span class="valueIcon" aria-hidden="true">🔎</span>
+            <h3>Transparencia</h3>
+          </div>
+          <p>Comunicación directa sobre avances y recomendaciones.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<hr class="divider" />
+
+  <!-- Servicios -->
+  <section id="servicios">
+    <div class="container">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">Servicios</h2>
+          <p class="sectionSub">
+            Soluciones integrales para perforación, rehabilitación, equipamiento y operación segura de pozos profundos.
+          </p>
+        </div>
+        <div class="sectionRight">🛠️ Atención técnica</div>
+      </div>
+
+      <div class="servicesGrid">
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Perforación de pozo profundo">
+          <div class="icon" aria-hidden="true">⛏️</div>
+          <h3>Perforación de pozos profundos</h3>
+          <p>Planeación, ejecución y recomendaciones técnicas para arrancar con seguridad.</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Limpieza y rehabilitación">
+          <div class="icon" aria-hidden="true">💧</div>
+          <h3>Limpieza y rehabilitación</h3>
+          <p>Recupera rendimiento y reduce fallas por desgaste, incrustaciones o sedimentos.</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Equipamiento de pozo">
+          <div class="icon" aria-hidden="true">🔧</div>
+          <h3>Equipamiento de pozo</h3>
+          <p>Instalación y puesta en marcha de bomba, tubería y componentes.</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Mantenimiento correctivo y preventivo">
+          <div class="icon" aria-hidden="true">🧰</div>
+          <h3>Mantenimiento correctivo y preventivo</h3>
+          <p>Reducimos paros y prolongamos la vida útil del sistema con revisiones y correcciones.</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Líneas eléctricas">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>Líneas eléctricas</h3>
+          <p>Apoyo a la infraestructura eléctrica relacionada con la operación del pozo.</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Trámite CONAGUA">
+          <div class="icon" aria-hidden="true">📄</div>
+          <h3>Trámites CONAGUA</h3>
+          <p>Acompañamiento en gestión de trámites (según el caso y requerimientos).</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Atención a emergencias">
+          <div class="icon" aria-hidden="true">🚨</div>
+          <h3>Atención a emergencias</h3>
+          <p>Respuesta rápida ante fallas críticas para minimizar el tiempo de paro.</p>
+        </article>
+
+        <article class="card serviceCard" tabindex="0" role="button" data-service="Asesoría para compra de componentes">
+          <div class="icon" aria-hidden="true">🛒</div>
+          <h3>Asesoría para compra de componentes</h3>
+          <p>Te ayudamos a elegir lo adecuado para tu pozo sin compras innecesarias.</p>
+        </article>
+      </div>
+
+      <div class="callout calloutTopMargin">
+        <strong>¿Listo para cotizar?</strong>
+        <p>Cuéntanos ubicación, servicio y urgencia. Te respondemos con una propuesta clara y rápida.</p>
+        <div class="ctaRow">
+          <a class="btn btnPrimary" href="#contacto">Solicitar presupuesto</a>
+          <a class="btn" href="tel:+523414133073">Llamar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<hr class="divider" />
+
+  <!-- Portafolio -->
+  <section id="portafolio">
+    <div class="container">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">Portafolio</h2>
+          <p class="sectionSub">
+            Fotografías reales de trabajos realizados (perforación, equipamiento, mantenimiento, zanjado, etc.).
+          </p>
+        </div>
+        <div class="sectionRight">🖼️ Proyectos reales</div>
+      </div>
+
+      <div class="grid2">
+        <article class="card portfolioCard">
+          <img class="portfolioImg" src="assets/img/portafolio-1.png" alt="Perforación de pozo profundo" loading="lazy" />
+          <h3>Perforación de pozo profundo</h3>
+          <p>Trabajo de perforación con enfoque en calidad, seguridad y entrega puntual.</p>
+        </article>
+
+        <article class="card portfolioCard">
+          <img class="portfolioImg" src="assets/img/portafolio-2.png" alt="Equipamiento de pozo profundo" loading="lazy" />
+          <h3>Equipamiento de pozo</h3>
+          <p>Instalación y puesta en marcha de sistema de bombeo y componentes.</p>
+        </article>
+
+        <article class="card portfolioCard">
+          <img class="portfolioImg" src="assets/img/portafolio-3.png" alt="Mantenimiento y reparación de equipo de pozo" loading="lazy" />
+          <h3>Mantenimiento y reparación</h3>
+          <p>Diagnóstico y reparación para recuperar el rendimiento del sistema.</p>
+        </article>
+
+        <article class="card portfolioCard">
+          <img class="portfolioImg" src="assets/img/portafolio-4.png" alt="Zanjado y obra complementaria" loading="lazy" />
+          <h3>Zanjado y obra complementaria</h3>
+          <p>Apoyos de infraestructura para obras hidráulicas y eléctricas.</p>
+        </article>
+      </div>
+
+      <div class="callout calloutTopMargin">
+        <strong>Calidad, seguridad y resultados</strong>
+        <p>
+          En Industrial Garmisa trabajamos bajo estándares de calidad y seguridad para garantizar un resultado satisfactorio.
+          También podemos apoyarte con trámites ante CONAGUA.
+        </p>
+        <div class="ctaRow">
+          <a class="btn btnPrimary" href="#contacto">Contáctanos</a>
+          <a class="btn" href="https://www.facebook.com" target="_blank" rel="noopener">Visítanos en Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <div class="container">
+      <div class="sectionHeader">
+        <div>
+          <h2 class="sectionTitle">Contacto</h2>
+          <p class="sectionSub">Solicita tu presupuesto ahora mismo.</p>
+          <p class="hint">Incluye profundidad estimada, urgencia y ubicación para una cotización más precisa.</p>
+        </div>
+        <div class="sectionRight">📨 Atención rápida</div>
+      </div>
+
+      <div class="contactShell">
+        <div class="gridContact3">
+
+          <div class="callout">
+            <strong>Enviar correo</strong>
+            <p class="hint hintTight">
+              Completa el formulario y abriremos tu aplicación de email con el mensaje listo.
+            </p>
+
+            <form id="quoteForm">
+              <div class="formGrid">
+                <div class="field">
+                  <label for="nombre">Nombre</label>
+                  <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" />
+                </div>
+
+                <div class="field">
+                  <label for="telefono">Teléfono</label>
+                  <input id="telefono" name="telefono" type="tel" placeholder="3312345678" autocomplete="tel" />
+                </div>
+
+                <div class="field">
+                  <label for="servicio">Servicio</label>
+                  <select id="servicio" name="servicio">
+                    <option value="">Selecciona una opción</option>
+                    <option>Perforación de pozo profundo</option>
+                    <option>Limpieza y rehabilitación</option>
+                    <option>Equipamiento de pozo</option>
+                    <option>Mantenimiento correctivo y preventivo</option>
+                    <option>Atención a emergencias</option>
+                    <option>Asesoría para compra de componentes</option>
+                    <option>Reparación de equipo de pozo</option>
+                    <option>Sistemas de riego</option>
+                    <option>Servicios de zanjado</option>
+                    <option>Líneas eléctricas</option>
+                    <option>Renta de planta de luz</option>
+                    <option>Trámite CONAGUA</option>
+
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="ubicacion">Ubicación</label>
+                  <input id="ubicacion" name="ubicacion" type="text" placeholder="Ej. Ciudad Guzmán, Jal." autocomplete="address-level2" />
+                </div>
+              </div>
+
+              <div class="field fieldTopMargin">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos lo básico: profundidad estimada, urgencia, referencias, etc."></textarea>
+              </div>
+
+              <div class="ctaRow ctaTopMargin">
+                <a class="btn btnPrimary" id="sendMail"
+                  href="mailto:contacto@industrialgarmisa.com?subject=Solicitud%20de%20presupuesto&body=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20un%20presupuesto.">
+                  Enviar correo
+                </a>
+              </div>
+            </form>
+          </div>
+
+          <div class="callout">
+            <strong>WhatsApp y teléfonos</strong>
+            <p class="hint hintTight">
+              Envía el mismo mensaje del formulario por WhatsApp o llámanos directamente.
+            </p>
+
+            <div class="ctaRow ctaRowTight">
+              <button class="btn btnPrimary" type="button" id="sendWhatsapp">Enviar por WhatsApp</button>
+              <a class="btn" href="tel:+523414133073">Llamar</a>
+            </div>
+
+            <div class="cardTight cardTopMargin">
+              <div class="badgeMini">📞 Teléfonos</div>
+
+              <ul class="contactList">
+                <li><a href="tel:+523414133073">📞 341-413-3073</a></li>
+                <li><a href="tel:+523414131665">📞 341-413-1665</a></li>
+                <li><a href="tel:+523414146110">📞 341-414-6110</a></li>
+              </ul>
+
+              <p class="hint hintTopMargin">
+                Tip: agrega tu urgencia para priorizar la atención.
+              </p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Ubicación</strong>
+            <p class="hint hintTight">
+              1 de Mayo #348, Centro, Zapotlán El Grande, Jalisco, 49000, México.
+            </p>
+
+            <div class="mapWrap" aria-label="Mapa">
+              <iframe
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación Industrial Garmisa"
+                src="https://www.google.com/maps?q=1%20de%20Mayo%20%23348%2C%20Centro%2C%20Zapotlan%20el%20Grande%2C%20Jalisco%2049000%2C%20Mexico&output=embed">
+              </iframe>
+            </div>
+
+            <div class="ctaRow ctaTopMargin">
+              <a class="btn btnGhost" target="_blank" rel="noopener"
+                href="https://www.google.com/maps?q=1%20de%20Mayo%20%23348%2C%20Centro%2C%20Zapotlan%20el%20Grande%2C%20Jalisco%2049000%2C%20Mexico">
+                Abrir en Google Maps
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footerGrid">
+        <div>
+          <div class="brand footerBrand">
+            <span class="logoBadge" aria-hidden="true">
+              <img class="logoImg" src="assets/img/logo.png" alt="Industrial Garmisa" width="80" height="80" loading="eager" />
+            </span>
+            <div class="brandText">
+              <strong>Industrial Garmisa</strong>
+              <span>Perforación de pozos profundos</span>
+            </div>
+          </div>
+
+          <p class="footerText">© Industrial Garmisa. Todos los derechos reservados.</p>
+          <p class="footerText footerTextTop">
+            Diseñado por
+            <a class="footerCredit" href="https://softwareinsights.com.mx" target="_blank" rel="noopener">
+              Software Insights
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footerBottom">
+        <div>Industrial Garmisa</div>
+        <div>Actualizado: <span id="year"></span></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="floatBtn" href="https://wa.me/523414133073" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <span class="waDot">✓</span> WhatsApp
+  </a>
+
+  <!-- Angular Router Outlet -->
+  <router-outlet></router-outlet>
+</body>
+</html>

@@ -1,85 +1,102 @@
-<!-- Hero Section -->
-<section class="hero-section">
+<section id="inicio" class="hero">
   <div class="container">
-    <div class="hero-content">
-      <h1 class="hero-title">Soluciones Industriales Innovadoras</h1>
-      <p class="hero-description">
-        Más de 30 años proporcionando soluciones de ingeniería industrial 
-        de alta calidad para empresas líderes en el sector.
-      </p>
-      <div class="hero-buttons">
-        <a routerLink="/servicios" class="btn btn-primary">Nuestros Servicios</a>
-        <a routerLink="/contacto" class="btn">Contactar</a>
-      </div>
-    </div>
-  </div>
-</section>
+    <div class="hero-grid">
 
-<!-- Services Preview -->
-<section class="services-section">
-  <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">Nuestros Servicios</h2>
-      <p class="section-description">
-        Ofrecemos una amplia gama de servicios industriales para optimizar 
-        sus procesos productivos.
-      </p>
-    </div>
-    
-    <div class="services-grid">
-      <div class="service-card" *ngFor="let service of services">
-        <div class="service-icon">
-          <i [class]="service.icon"></i>
+      <!-- IZQUIERDA -->
+      <div class="hero-left">
+        <div class="badge-pill">
+          <span class="icon">💧</span> Perforación de Pozos Profundos
         </div>
-        <h3 class="service-title">{{ service.title }}</h3>
-        <p class="service-description">{{ service.description }}</p>
-      </div>
-    </div>
-    
-    <div class="text-center mt-4">
-      <a routerLink="/servicios" class="btn btn-primary">Ver Todos los Servicios</a>
-    </div>
-  </div>
-</section>
 
-<!-- About Preview -->
-<section class="about-section">
-  <div class="container">
-    <div class="about-content">
-      <div class="about-text">
-        <h2 class="section-title">Industrial Garmisa</h2>
-        <p>
-          Fundada en 1990, Industrial Garmisa se ha consolidado como líder 
-          en el sector industrial, ofreciendo soluciones innovadoras y de 
-          calidad comprobada.
+        <h1 class="hero-title">
+          Especialistas en
+          <span class="highlight">perforación de pozos profundos</span>
+          en Ciudad Guzmán, Jalisco
+        </h1>
+
+        <p class="hero-description">
+          A la vanguardia en el equipamiento y perforación de pozos profundos.
+          Solicita un presupuesto para proyectos de perforación, equipamiento o mantenimiento.
         </p>
-        <ul class="about-list">
-          <li><i class="fas fa-check-circle"></i> Más de 30 años de experiencia</li>
-          <li><i class="fas fa-check-circle"></i> Equipo de ingenieros especializados</li>
-          <li><i class="fas fa-check-circle"></i> Tecnología de última generación</li>
-          <li><i class="fas fa-check-circle"></i> Servicio post-venta garantizado</li>
-        </ul>
-        <a routerLink="/nosotros" class="btn btn-primary mt-3">Conócenos Mejor</a>
-      </div>
-      <div class="about-image">
-        <div class="image-placeholder">
-          <i class="fas fa-industry"></i>
-          <p>Industrial Garmisa</p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" routerLink="/contacto">
+            Solicitar presupuesto
+          </a>
+          <a class="btn-secondary" routerLink="/nosotros">
+            Conócenos
+          </a>
+        </div>
+
+        <div class="hero-features">
+          <div class="feature-item"><span>✓</span> Respuesta inmediata</div>
+          <div class="feature-item"><span>✓</span> Soluciones integrales</div>
+          <div class="feature-item"><span>✓</span> Calidad y seguridad</div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- CTA Section -->
-<section class="cta-section">
-  <div class="container">
-    <div class="cta-content">
-      <h2 class="cta-title">¿Necesita una solución industrial?</h2>
-      <p class="cta-description">
-        Contáctenos hoy mismo para una consulta gratuita.
-      </p>
-      <a routerLink="/contacto" class="btn btn-primary">Solicitar Presupuesto</a>
+      <!-- DERECHA -->
+      <div class="hero-right">
+
+        <div class="hero-image-card">
+          <img
+            src="assets/img/hero-pozo.jpg"
+            alt="Perforación y equipamiento de pozos profundos en Ciudad Guzmán"
+            loading="eager"
+          />
+
+          <div class="image-content">
+            <div class="tag-row">
+              <span class="glass-tag">Equipamiento · Perforación · Reparación</span>
+              <span class="glass-tag">Zapotlán El Grande</span>
+            </div>
+
+            <div class="stats-row">
+              <div>
+                <strong>+25 años</strong>
+                <span>de experiencia en la región</span>
+              </div>
+              <div>
+                <strong>Atención</strong>
+                <span>rápida y personalizada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="card-white">
+            <span class="card-icon">📄</span>
+            <div class="card-text">
+              <h3>Trámites CONAGUA</h3>
+              <p>Te apoyamos en trámites ante la Comisión Nacional del Agua.</p>
+            </div>
+          </div>
+
+          <div class="card-white emergency">
+            <span class="card-icon">🚨</span>
+            <div class="card-text">
+              <h3>Atención a emergencias</h3>
+              <p>
+                Si tu pozo se detuvo o hay una falla crítica,
+                atendemos con prioridad.
+              </p>
+
+              <div class="card-buttons">
+                <a routerLink="/contacto" class="btn-dark">Reportar ahora</a>
+                <a
+                  href="https://wa.me/523414133073"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-outline">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
   </div>
 </section>

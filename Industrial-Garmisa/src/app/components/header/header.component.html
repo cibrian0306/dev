@@ -1,17 +1,34 @@
 <header class="header">
   <div class="container">
     <div class="header-content">
+
+      <!-- LOGO + NOMBRE -->
       <div class="logo">
         <a routerLink="/" class="logo-link">
-          <h1 class="logo-text">Industrial Garmisa</h1>
-          <p class="logo-subtitle">Soluciones Industriales</p>
+
+          <img
+            src="assets/img/logo.png"
+            alt="Industrial Garmisa"
+            class="logo-img"
+            width="100"
+            height="60"
+          />
+
+          <div class="logo-texts">
+            <h1 class="logo-text">Industrial Garmisa</h1>
+            <p class="logo-subtitle">Perforación de pozos profundos</p>
+          </div>
+
         </a>
       </div>
-      
+
+      <!-- NAVEGACIÓN DESKTOP -->
       <nav class="navigation desktop-nav">
         <ul class="nav-list">
           <li class="nav-item">
-            <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link">
+            <a routerLink="/" routerLinkActive="active"
+               [routerLinkActiveOptions]="{ exact: true }"
+               class="nav-link">
               Inicio
             </a>
           </li>
@@ -32,41 +49,38 @@
           </li>
         </ul>
       </nav>
-      
+
+      <!-- BOTÓN MENÚ MÓVIL -->
       <button class="mobile-menu-btn" (click)="toggleMenu()" aria-label="Toggle menu">
         <i class="fas fa-bars"></i>
       </button>
+
     </div>
   </div>
-  
-  <!-- Mobile Menu -->
+
+  <!-- MENÚ MÓVIL -->
   <div class="mobile-menu" [class.active]="isMenuOpen">
     <div class="mobile-menu-content">
+
       <button class="mobile-close-btn" (click)="closeMenu()" aria-label="Close menu">
         <i class="fas fa-times"></i>
       </button>
+
       <ul class="mobile-nav-list">
-        <li class="mobile-nav-item">
-          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="mobile-nav-link" (click)="closeMenu()">
-            <i class="fas fa-home"></i> Inicio
-          </a>
+        <li>
+          <a routerLink="/" (click)="closeMenu()">Inicio</a>
         </li>
-        <li class="mobile-nav-item">
-          <a routerLink="/nosotros" routerLinkActive="active" class="mobile-nav-link" (click)="closeMenu()">
-            <i class="fas fa-users"></i> Nosotros
-          </a>
+        <li>
+          <a routerLink="/nosotros" (click)="closeMenu()">Nosotros</a>
         </li>
-        <li class="mobile-nav-item">
-          <a routerLink="/servicios" routerLinkActive="active" class="mobile-nav-link" (click)="closeMenu()">
-            <i class="fas fa-cogs"></i> Servicios
-          </a>
+        <li>
+          <a routerLink="/servicios" (click)="closeMenu()">Servicios</a>
         </li>
-        <li class="mobile-nav-item">
-          <a routerLink="/contacto" routerLinkActive="active" class="mobile-nav-link" (click)="closeMenu()">
-            <i class="fas fa-envelope"></i> Contacto
-          </a>
+        <li>
+          <a routerLink="/contacto" (click)="closeMenu()">Contacto</a>
         </li>
       </ul>
+
     </div>
   </div>
 </header>
